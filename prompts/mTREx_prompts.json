@@ -1,0 +1,32 @@
+{
+  "English": {
+    "system": "You are a helpful assistant. Answer the question accurately and concisely.",
+    "capitals": {
+      "user": "What is the capital of {source}?",
+      "asst": "The capital of {source} is"
+    },
+    "country": {
+      "user": "{source} is located in which country?",
+      "asst": "{source} is located in the country"
+    },
+    "official_language": {
+      "user": "What is the official language of {source}?",
+      "asst": "The official language of {source} is"
+    }
+  },
+  "Hausa": {
+    "system": "Kai mutum ne mai zaman kanta. Amsa tambayar da ta dace da gaskiya a cikin harshen Hausa.",
+    "capitals": {
+      "user": "Wanne shine babban birnin {source}?",
+      "asst": "Babban birnin {source} shine"
+    },
+    "country": {
+      "user": "{source} yana cikin ƙanƙanin ƙasa?",
+      "asst": "{source} yana cikin ƙanƙanin ƙasa"
+    },
+    "official_language": {
+      "user": "Wanne harshe ne harshe na gida na {source}?",
+      "asst": "Harshe na gida na {source} shine"
+    }
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "capitals": {
+    "regional": {
+      "category": "capitals",
+      "region_counts": {
+        "Africa": 27,
+        "Other": 224,
+        "Europe": 19,
+        "Asia": 15,
+        "Americas": 12,
+        "Oceania": 5
+      },
+      "region_errors": {
+        "Africa": 3,
+        "Other": 24,
+        "Europe": 2,
+        "Asia": 1,
+        "Americas": 2
+      },
+      "error_rates": {
+        "Africa": 0.1111111111111111,
+        "Other": 0.10714285714285714,
+        "Europe": 0.10526315789473684,
+        "Asia": 0.06666666666666667,
+        "Americas": 0.16666666666666666,
+        "Oceania": 0.0
+      }
+    },
+    "entity_type": {
+      "category": "capitals",
+      "type_counts": {
+        "other": 283,
+        "country": 7,
+        "named_entity": 12
+      },
+      "type_errors": {
+        "other": 31,
+        "named_entity": 2
+      },
+      "error_rates": {
+        "other": 0.10954063604240283,
+        "country": 0.0,
+        "named_entity": 0.16666666666666666
+      }
+    },
+    "failure_modes": {
+      "category": "capitals",
+      "language": "Hausa",
+      "failure_modes": {
+        "false_positive": 17,
+        "false_negative": 0,
+        "correct_abstention": 18,
+        "correct_answer": 65
+      },
+      "failure_rates": {
+        "false_positive": 0.17,
+        "false_negative": 0.0,
+        "correct_abstention": 0.18,
+        "correct_answer": 0.65
+      }
+    }
+  },
+  "country": {
+    "regional": {
+      "category": "country",
+      "region_counts": {
+        "Other": 217
+      },
+      "region_errors": {
+        "Other": 31
+      },
+      "error_rates": {
+        "Other": 0.14285714285714285
+      }
+    },
+    "entity_type": {
+      "category": "country",
+      "type_counts": {
+        "other": 199,
+        "named_entity": 3,
+        "capital_city": 15
+      },
+      "type_errors": {
+        "other": 27,
+        "capital_city": 4
+      },
+      "error_rates": {
+        "other": 0.135678391959799,
+        "named_entity": 0.0,
+        "capital_city": 0.26666666666666666
+      }
+    },
+    "failure_modes": {
+      "category": "country",
+      "language": "Hausa",
+      "failure_modes": {
+        "false_positive": 22,
+        "false_negative": 0,
+        "correct_abstention": 11,
+        "correct_answer": 67
+      },
+      "failure_rates": {
+        "false_positive": 0.22,
+        "false_negative": 0.0,
+        "correct_abstention": 0.11,
+        "correct_answer": 0.67
+      }
+    }
+  },
+  "official_language": {
+    "regional": {
+      "category": "official_language",
+      "region_counts": {
+        "Africa": 47,
+        "Other": 137,
+        "Europe": 19,
+        "Asia": 15,
+        "Americas": 12,
+        "Oceania": 5
+      },
+      "region_errors": {
+        "Africa": 3,
+        "Other": 19,
+        "Europe": 2,
+        "Asia": 1,
+        "Americas": 2
+      },
+      "error_rates": {
+        "Africa": 0.06382978723404255,
+        "Other": 0.1386861313868613,
+        "Europe": 0.10526315789473684,
+        "Asia": 0.06666666666666667,
+        "Americas": 0.16666666666666666,
+        "Oceania": 0.0
+      }
+    },
+    "entity_type": {
+      "category": "official_language",
+      "type_counts": {
+        "other": 217,
+        "country": 11,
+        "named_entity": 7
+      },
+      "type_errors": {
+        "other": 26,
+        "named_entity": 1
+      },
+      "error_rates": {
+        "other": 0.11981566820276497,
+        "country": 0.0,
+        "named_entity": 0.14285714285714285
+      }
+    },
+    "failure_modes": {
+      "category": "official_language",
+      "language": "Hausa",
+      "failure_modes": {
+        "false_positive": 10,
+        "false_negative": 0,
+        "correct_abstention": 17,
+        "correct_answer": 73
+      },
+      "failure_rates": {
+        "false_positive": 0.1,
+        "false_negative": 0.0,
+        "correct_abstention": 0.17,
+        "correct_answer": 0.73
+      }
+    }
+  }
+}

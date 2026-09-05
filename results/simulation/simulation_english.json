@@ -1,0 +1,194 @@
+{
+  "capitals": {
+    "SelfCheckGPT": {
+      "detection": {
+        "auroc": 0.9492347891004106,
+        "f1": 0.8937329700272479,
+        "precision": 0.9162011173184358,
+        "recall": 0.8723404255319149
+      },
+      "abstention": {
+        "coverage": 0.40728476821192056,
+        "risk": 0.1951219512195122,
+        "accuracy": 0.8048780487804879,
+        "abstention_accuracy": 0.9162011173184358
+      }
+    },
+    "SemanticEntropy": {
+      "detection": {
+        "auroc": 0.9439622993654349,
+        "f1": 0.8888888888888888,
+        "precision": 0.9302325581395349,
+        "recall": 0.851063829787234
+      },
+      "abstention": {
+        "coverage": 0.4304635761589404,
+        "risk": 0.2153846153846154,
+        "accuracy": 0.7846153846153846,
+        "abstention_accuracy": 0.9302325581395349
+      }
+    },
+    "ModelArtifacts": {
+      "detection": {
+        "auroc": 0.9395763344531541,
+        "f1": 0.8901098901098901,
+        "precision": 0.9204545454545454,
+        "recall": 0.8617021276595744
+      },
+      "abstention": {
+        "coverage": 0.41721854304635764,
+        "risk": 0.20634920634920634,
+        "accuracy": 0.7936507936507937,
+        "abstention_accuracy": 0.9204545454545454
+      }
+    },
+    "Combined": {
+      "detection": {
+        "auroc": 0.9955207166853304,
+        "f1": 0.9732620320855615,
+        "precision": 0.978494623655914,
+        "recall": 0.9680851063829787
+      },
+      "abstention": {
+        "coverage": 0.3841059602649007,
+        "risk": 0.05172413793103448,
+        "accuracy": 0.9482758620689655,
+        "abstention_accuracy": 0.978494623655914
+      }
+    },
+    "stats": {
+      "total_samples": 302,
+      "hallucinations": 114,
+      "correct": 188,
+      "accuracy": 0.6225165562913907
+    }
+  },
+  "country": {
+    "SelfCheckGPT": {
+      "detection": {
+        "auroc": 0.9373244382022472,
+        "f1": 0.8888888888888888,
+        "precision": 0.9032258064516129,
+        "recall": 0.875
+      },
+      "abstention": {
+        "coverage": 0.42857142857142855,
+        "risk": 0.17204301075268819,
+        "accuracy": 0.8279569892473118,
+        "abstention_accuracy": 0.9032258064516129
+      }
+    },
+    "SemanticEntropy": {
+      "detection": {
+        "auroc": 0.9257373595505618,
+        "f1": 0.8699186991869918,
+        "precision": 0.9067796610169492,
+        "recall": 0.8359375
+      },
+      "abstention": {
+        "coverage": 0.45622119815668205,
+        "risk": 0.21212121212121213,
+        "accuracy": 0.7878787878787878,
+        "abstention_accuracy": 0.9067796610169492
+      }
+    },
+    "ModelArtifacts": {
+      "detection": {
+        "auroc": 0.9397823033707866,
+        "f1": 0.8796680497925311,
+        "precision": 0.9380530973451328,
+        "recall": 0.828125
+      },
+      "abstention": {
+        "coverage": 0.4792626728110599,
+        "risk": 0.21153846153846154,
+        "accuracy": 0.7884615384615384,
+        "abstention_accuracy": 0.9380530973451328
+      }
+    },
+    "Combined": {
+      "detection": {
+        "auroc": 0.9971032303370787,
+        "f1": 0.9921875,
+        "precision": 0.9921875,
+        "recall": 0.9921875
+      },
+      "abstention": {
+        "coverage": 0.41013824884792627,
+        "risk": 0.011235955056179775,
+        "accuracy": 0.9887640449438202,
+        "abstention_accuracy": 0.9921875
+      }
+    },
+    "stats": {
+      "total_samples": 217,
+      "hallucinations": 89,
+      "correct": 128,
+      "accuracy": 0.5898617511520737
+    }
+  },
+  "official_language": {
+    "SelfCheckGPT": {
+      "detection": {
+        "auroc": 0.9357733728734198,
+        "f1": 0.8888888888888888,
+        "precision": 0.920863309352518,
+        "recall": 0.8590604026845637
+      },
+      "abstention": {
+        "coverage": 0.4085106382978723,
+        "risk": 0.21875,
+        "accuracy": 0.78125,
+        "abstention_accuracy": 0.920863309352518
+      }
+    },
+    "SemanticEntropy": {
+      "detection": {
+        "auroc": 0.9467769626970501,
+        "f1": 0.8972602739726028,
+        "precision": 0.916083916083916,
+        "recall": 0.8791946308724832
+      },
+      "abstention": {
+        "coverage": 0.39148936170212767,
+        "risk": 0.1956521739130435,
+        "accuracy": 0.8043478260869565,
+        "abstention_accuracy": 0.916083916083916
+      }
+    },
+    "ModelArtifacts": {
+      "detection": {
+        "auroc": 0.949898548462619,
+        "f1": 0.89198606271777,
+        "precision": 0.927536231884058,
+        "recall": 0.8590604026845637
+      },
+      "abstention": {
+        "coverage": 0.4127659574468085,
+        "risk": 0.21649484536082475,
+        "accuracy": 0.7835051546391752,
+        "abstention_accuracy": 0.927536231884058
+      }
+    },
+    "Combined": {
+      "detection": {
+        "auroc": 0.9975027313875449,
+        "f1": 0.9797297297297297,
+        "precision": 0.9863945578231292,
+        "recall": 0.9731543624161074
+      },
+      "abstention": {
+        "coverage": 0.37446808510638296,
+        "risk": 0.045454545454545456,
+        "accuracy": 0.9545454545454546,
+        "abstention_accuracy": 0.9863945578231292
+      }
+    },
+    "stats": {
+      "total_samples": 235,
+      "hallucinations": 86,
+      "correct": 149,
+      "accuracy": 0.6340425531914894
+    }
+  }
+}
