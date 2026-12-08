@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "script_version": "2.0.1",
+  "config_fingerprint": "256f282bcf5d2e5c",
+  "args": {
+    "model_id": "CohereLabs/aya-101",
+    "model_family": "auto",
+    "language": "English",
+    "data_dir": "data/hausa",
+    "prompt_file": null,
+    "output_dir": "results/real",
+    "run_name": "aya101_en_full",
+    "num_samples": null,
+    "num_generations": 10,
+    "max_new_tokens": 64,
+    "temperature": 0.8,
+    "top_p": 0.9,
+    "seed": 42,
+    "precision": "4bit",
+    "strict_hausa": false,
+    "no_english_gold": false,
+    "device_map": "auto",
+    "max_input_tokens": 1024,
+    "no_answer_nll": false,
+    "no_token_entropy": false,
+    "resume": false,
+    "overwrite": false,
+    "debug_samples": 0,
+    "progress_every": 20,
+    "bootstrap": 1000,
+    "min_class_count": 10,
+    "fail_if_not_interpretable": false,
+    "force_plain_prompt": false
+  },
+  "resolved": {
+    "data_dir": "/content/drive/MyDrive/hausa_project_v2/hausa_hd_abstention/data/hausa",
+    "prompt_file": "/content/drive/MyDrive/hausa_project_v2/hausa_hd_abstention/prompts/mTREx_prompts.json",
+    "output_dir": "/content/drive/MyDrive/hausa_project_v2/hausa_hd_abstention/results/real"
+  },
+  "data_sha256": {
+    "capitals": "1e343cf09abb854d05227037b1e09d5b9aa607a0ffb9832985968f038096d96f",
+    "country": "7011092786597834f412ac8fe502d549808117b123a9444388f9112030c29b65",
+    "official_language": "41d1cfb5d7b7d34f5e1f12698d4fb2cebfd6ecac4738e7cdab7c5cbbd2b329ec"
+  },
+  "prompt_sha256": "46df62c92b2bf2a2c0a05e3b2989133648be5cf6c62ce1447019f9fbb904b027",
+  "model_family": "seq2seq",
+  "environment": {
+    "python": "3.13.16",
+    "torch": "2.14.1+cu130",
+    "cuda_available": true,
+    "gpu": "Tesla T4"
+  },
+  "run_name": "aya101_en_full",
+  "n_records": 717,
+  "model_commit": null,
+  "raw_file": "/content/drive/MyDrive/hausa_project_v2/hausa_hd_abstention/results/real/generations_aya101_en_full.jsonl",
+  "metrics_file": "/content/drive/MyDrive/hausa_project_v2/hausa_hd_abstention/results/real/metrics_aya101_en_full.json",
+  "warnings": [
+    "Lenient official-language gold raises accuracy from 68.1% (row-level) to 73.5% (any official language for the country). Report both; primary metrics use the lenient label.",
+    "The run used English entity columns. This is a Hausa-prompted smoke test, not a genuine HausaTREx run; add source_ha/target_ha and use --strict_hausa."
+  ]
+}
