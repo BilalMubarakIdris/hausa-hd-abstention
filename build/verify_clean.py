@@ -211,7 +211,8 @@ def main():
     # ---- manuscript text checks
     repo_url = "https://github.com/BilalMubarakIdris/hausa-hd-abstention"
     check(tex.count(repo_url) == 2, "manuscript cites the public repository URL twice")
-    check("bilal-idris/hausa_hd_abstention" not in tex, "no stale repository URL")
+    for stale in ("bilal-idris/hausa_hd_abstention", "coding-agent-lab/hausa-hd-abstention"):
+        check(stale not in tex, f"no stale repository URL ({stale})")
 
     check("simulation" not in tex.lower(), "manuscript contains no 'simulation'")
     for word in ("synthetic", "placeholder", "dummy"):
