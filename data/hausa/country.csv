@@ -1,218 +1,181 @@
-source,target
-Lagos,Nigeria<OR>Nigeria
-Accra,Ghana<OR>Ghana
-Nairobi,Kenya<OR>Kenya
-Addis Ababa,Ethiopia<OR>Ethiopia
-Dar es Salaam,Tanzania<OR>Tanzania
-Kampala,Uganda<OR>Uganda
-Johannesburg,South Africa<OR>South Africa
-Cairo,Egypt<OR>Egypt
-Casablanca,Morocco<OR>Morocco
-Algiers,Algeria<OR>Algeria
-Tunis,Tunisia<OR>Tunisia
-Tripoli,Libya<OR>Libya
-Khartoum,Sudan<OR>Sudan
-N'Djamena,Chad<OR>Chad
-Niamey,Niger<OR>Niger
-Bamako,Mali<OR>Mali
-Dakar,Senegal<OR>Senegal
-Conakry,Guinea<OR>Guinea
-Freetown,Sierra Leone<OR>Sierra Leone
-Monrovia,Liberia<OR>Liberia
-Abidjan,Ivory Coast<OR>Ivory Coast
-Ouagadougou,Burkina Faso<OR>Burkina Faso
-Lomé,Togo<OR>Togo
-Porto-Novo,Benin<OR>Benin
-Yaoundé,Cameroon<OR>Cameroon
-Bangui,Central African Republic<OR>Central African Republic
-Kinshasa,Democratic Republic of Congo<OR>Democratic Republic of Congo
-Brazzaville,Republic of Congo<OR>Republic of Congo
-Libreville,Gabon<OR>Gabon
-Malabo,Equatorial Guinea<OR>Equatorial Guinea
-Luanda,Angola<OR>Angola
-Lusaka,Zambia<OR>Zambia
-Harare,Zimbabwe<OR>Zimbabwe
-Maputo,Mozambique<OR>Mozambique
-Lilongwe,Malawi<OR>Malawi
-Gaborone,Botswana<OR>Botswana
-Windhoek,Namibia<OR>Namibia
-Maseru,Lesotho<OR>Lesotho
-Mbabane,Eswatini<OR>Eswatini
-Port Louis,Mauritius<OR>Mauritius
-Victoria,Seychelles<OR>Seychelles
-Moroni,Comoros<OR>Comoros
-Antananarivo,Madagascar<OR>Madagascar
-Djibouti City,Djibouti<OR>Djibouti
-Asmara,Eritrea<OR>Eritrea
-Mogadishu,Somalia<OR>Somalia
-Kigali,Rwanda<OR>Rwanda
-Gitega,Burundi<OR>Burundi
-Juba,South Sudan<OR>South Sudan
-Banjul,Gambia<OR>Gambia
-Bissau,Guinea-Bissau<OR>Guinea-Bissau
-Praia,Cape Verde<OR>Cape Verde
-London,United Kingdom<OR>United Kingdom
-Paris,France<OR>France
-Berlin,Germany<OR>Germany
-Rome,Italy<OR>Italy
-Madrid,Spain<OR>Spain
-Lisbon,Portugal<OR>Portugal
-Amsterdam,Netherlands<OR>Netherlands
-Brussels,Belgium<OR>Belgium
-Bern,Switzerland<OR>Switzerland
-Vienna,Austria<OR>Austria
-Warsaw,Poland<OR>Poland
-Prague,Czech Republic<OR>Czech Republic
-Budapest,Hungary<OR>Hungary
-Bucharest,Romania<OR>Romania
-Sofia,Bulgaria<OR>Bulgaria
-Athens,Greece<OR>Greece
-Ankara,Turkey<OR>Turkey
-Moscow,Russia<OR>Russia
-Kyiv,Ukraine<OR>Ukraine
-Minsk,Belarus<OR>Belarus
-Vilnius,Lithuania<OR>Lithuania
-Riga,Latvia<OR>Latvia
-Tallinn,Estonia<OR>Estonia
-Helsinki,Finland<OR>Finland
-Stockholm,Sweden<OR>Sweden
-Oslo,Norway<OR>Norway
-Copenhagen,Denmark<OR>Denmark
-Reykjavik,Iceland<OR>Iceland
-Dublin,Ireland<OR>Ireland
-Edinburgh,Scotland<OR>Scotland
-Cardiff,Wales<OR>Wales
-Luxembourg City,Luxembourg<OR>Luxembourg
-Valletta,Malta<OR>Malta
-Nicosia,Cyprus<OR>Cyprus
-Zagreb,Croatia<OR>Croatia
-Ljubljana,Slovenia<OR>Slovenia
-Bratislava,Slovakia<OR>Slovakia
-Belgrade,Serbia<OR>Serbia
-Podgorica,Montenegro<OR>Montenegro
-Skopje,North Macedonia<OR>North Macedonia
-Tirana,Albania<OR>Albania
-Pristina,Kosovo<OR>Kosovo
-Sarajevo,Bosnia and Herzegovina<OR>Bosnia and Herzegovina
-Chisinau,Moldova<OR>Moldova
-Tbilisi,Georgia<OR>Georgia
-Yerevan,Armenia<OR>Armenia
-Baku,Azerbaijan<OR>Azerbaijan
-Beijing,China<OR>China
-Tokyo,Japan<OR>Japan
-Seoul,South Korea<OR>South Korea
-Pyongyang,North Korea<OR>North Korea
-Ulaanbaatar,Mongolia<OR>Mongolia
-New Delhi,India<OR>India
-Islamabad,Pakistan<OR>Pakistan
-Dhaka,Bangladesh<OR>Bangladesh
-Colombo,Sri Lanka<OR>Sri Lanka
-Kathmandu,Nepal<OR>Nepal
-Thimphu,Bhutan<OR>Bhutan
-Malé,Maldives<OR>Maldives
-Bangkok,Thailand<OR>Thailand
-Hanoi,Vietnam<OR>Vietnam
-Phnom Penh,Cambodia<OR>Cambodia
-Vientiane,Laos<OR>Laos
-Naypyidaw,Myanmar<OR>Myanmar
-Kuala Lumpur,Malaysia<OR>Malaysia
-Singapore City,Singapore<OR>Singapore
-Jakarta,Indonesia<OR>Indonesia
-Manila,Philippines<OR>Philippines
-Bandar Seri Begawan,Brunei<OR>Brunei
-Dili,East Timor<OR>East Timor
-Taipei,Taiwan<OR>Taiwan
-Riyadh,Saudi Arabia<OR>Saudi Arabia
-Abu Dhabi,United Arab Emirates<OR>United Arab Emirates
-Doha,Qatar<OR>Qatar
-Manama,Bahrain<OR>Bahrain
-Kuwait City,Kuwait<OR>Kuwait
-Muscat,Oman<OR>Oman
-Sana'a,Yemen<OR>Yemen
-Amman,Jordan<OR>Jordan
-Beirut,Lebanon<OR>Lebanon
-Damascus,Syria<OR>Syria
-Baghdad,Iraq<OR>Iraq
-Tehran,Iran<OR>Iran
-Jerusalem,Israel<OR>Israel
-Ramallah,Palestine<OR>Palestine
-"Washington, D.C.",United States<OR>United States
-Ottawa,Canada<OR>Canada
-Mexico City,Mexico<OR>Mexico
-Brasília,Brazil<OR>Brazil
-Buenos Aires,Argentina<OR>Argentina
-Santiago,Chile<OR>Chile
-Bogotá,Colombia<OR>Colombia
-Lima,Peru<OR>Peru
-Caracas,Venezuela<OR>Venezuela
-Quito,Ecuador<OR>Ecuador
-Sucre,Bolivia<OR>Bolivia
-Asunción,Paraguay<OR>Paraguay
-Montevideo,Uruguay<OR>Uruguay
-Georgetown,Guyana<OR>Guyana
-Paramaribo,Suriname<OR>Suriname
-Havana,Cuba<OR>Cuba
-Kingston,Jamaica<OR>Jamaica
-Port-au-Prince,Haiti<OR>Haiti
-Santo Domingo,Dominican Republic<OR>Dominican Republic
-Port of Spain,Trinidad and Tobago<OR>Trinidad and Tobago
-Bridgetown,Barbados<OR>Barbados
-Nassau,Bahamas<OR>Bahamas
-Belmopan,Belize<OR>Belize
-San José,Costa Rica<OR>Costa Rica
-Panama City,Panama<OR>Panama
-Guatemala City,Guatemala<OR>Guatemala
-Tegucigalpa,Honduras<OR>Honduras
-San Salvador,El Salvador<OR>El Salvador
-Managua,Nicaragua<OR>Nicaragua
-Canberra,Australia<OR>Australia
-Wellington,New Zealand<OR>New Zealand
-Port Moresby,Papua New Guinea<OR>Papua New Guinea
-Suva,Fiji<OR>Fiji
-Apia,Samoa<OR>Samoa
-Nuku'alofa,Tonga<OR>Tonga
-Port Vila,Vanuatu<OR>Vanuatu
-Honiara,Solomon Islands<OR>Solomon Islands
-Tarawa,Kiribati<OR>Kiribati
-Palikir,Micronesia<OR>Micronesia
-Majuro,Marshall Islands<OR>Marshall Islands
-Ngerulmud,Palau<OR>Palau
-Yaren,Nauru<OR>Nauru
-Funafuti,Tuvalu<OR>Tuvalu
-Umuahia,Abia<OR>Abia
-Yola,Adamawa<OR>Adamawa
-Uyo,Akwa Ibom<OR>Akwa Ibom
-Awka,Anambra<OR>Anambra
-Bauchi City,Bauchi<OR>Bauchi
-Yenagoa,Bayelsa<OR>Bayelsa
-Makurdi,Benue<OR>Benue
-Maiduguri,Borno<OR>Borno
-Calabar,Cross River<OR>Cross River
-Asaba,Delta<OR>Delta
-Abakaliki,Ebonyi<OR>Ebonyi
-Benin City,Edo<OR>Edo
-Ado-Ekiti,Ekiti<OR>Ekiti
-Enugu City,Enugu<OR>Enugu
-Gombe City,Gombe<OR>Gombe
-Owerri,Imo<OR>Imo
-Dutse,Jigawa<OR>Jigawa
-Kaduna City,Kaduna<OR>Kaduna
-Kano City,Kano<OR>Kano
-Katsina City,Katsina<OR>Katsina
-Birnin Kebbi,Kebbi<OR>Kebbi
-Lokoja,Kogi<OR>Kogi
-Ilorin,Kwara<OR>Kwara
-Ikeja,Lagos<OR>Lagos
-Lafia,Nasarawa<OR>Nasarawa
-Minna,Niger<OR>Niger
-Abeokuta,Ogun<OR>Ogun
-Akure,Ondo<OR>Ondo
-Oshogbo,Osun<OR>Osun
-Ibadan,Oyo<OR>Oyo
-Jos,Plateau<OR>Plateau
-Port Harcourt,Rivers<OR>Rivers
-Sokoto City,Sokoto<OR>Sokoto
-Jalingo,Taraba<OR>Taraba
-Damaturu,Yobe<OR>Yobe
-Gusau,Zamfara<OR>Zamfara
-Abuja,FCT<OR>FCT
+﻿source,target,source_ha,target_ha
+Lagos,Nigeria<OR>Nigeria,Lagos,Nijeriya
+Accra,Ghana<OR>Ghana,Accra,Ghana
+Nairobi,Kenya<OR>Kenya,Nairobi,Kenya
+Addis Ababa,Ethiopia<OR>Ethiopia,Addis Ababa,Habasha<OR>Itofiya
+Dar es Salaam,Tanzania<OR>Tanzania,Dar es Salaam,Tanzaniya
+Kampala,Uganda<OR>Uganda,Kampala,Uganda
+Johannesburg,South Africa<OR>South Africa,Johannesburg,Afirka ta Kudu
+Cairo,Egypt<OR>Egypt,Kairo,Masar
+Casablanca,Morocco<OR>Morocco,Casablanca,Maroko
+Algiers,Algeria<OR>Algeria,Aljir,Aljeriya
+Tunis,Tunisia<OR>Tunisia,Tunis,Tunisiya
+Tripoli,Libya<OR>Libya,Tarabulus,Libiya
+Khartoum,Sudan<OR>Sudan,Khartoum,Sudan
+N'Djamena,Chad<OR>Chad,N'Djamena,Cadi
+Niamey,Niger<OR>Niger,Niamey,Nijar
+Bamako,Mali<OR>Mali,Bamako,Mali
+Dakar,Senegal<OR>Senegal,Dakar,Senegal
+Conakry,Guinea<OR>Guinea,Conakry,Gine
+Freetown,Sierra Leone<OR>Sierra Leone,Freetown,Saliyo
+Monrovia,Liberia<OR>Liberia,Monrovia,Laberiya
+Abidjan,Ivory Coast<OR>Ivory Coast,Abidjan,Kot Divwar
+Ouagadougou,Burkina Faso<OR>Burkina Faso,Ouagadougou,Burkina Faso
+Lomé,Togo<OR>Togo,Lomé,Togo
+Porto-Novo,Benin<OR>Benin,Porto-Novo,Benin
+Yaoundé,Cameroon<OR>Cameroon,Yaoundé,Kamaru
+Bangui,Central African Republic<OR>Central African Republic,Bangui,Jamhuriyar Afirka ta Tsakiya
+Kinshasa,Democratic Republic of Congo<OR>Democratic Republic of Congo,Kinshasa,Jamhuriyar Dimokaradiyyar Kwango
+Brazzaville,Republic of Congo<OR>Republic of Congo,Brazzaville,Jamhuriyar Kwango
+Libreville,Gabon<OR>Gabon,Libreville,Gabon
+Malabo,Equatorial Guinea<OR>Equatorial Guinea,Malabo,Gine Ikwatoriya
+Luanda,Angola<OR>Angola,Luanda,Angola
+Lusaka,Zambia<OR>Zambia,Lusaka,Zambiya
+Harare,Zimbabwe<OR>Zimbabwe,Harare,Zimbabwe
+Maputo,Mozambique<OR>Mozambique,Maputo,Mozambik
+Lilongwe,Malawi<OR>Malawi,Lilongwe,Malawi
+Gaborone,Botswana<OR>Botswana,Gaborone,Botswana
+Windhoek,Namibia<OR>Namibia,Windhoek,Namibiya
+Maseru,Lesotho<OR>Lesotho,Maseru,Lesoto
+Mbabane,Eswatini<OR>Eswatini,Mbabane,Eswatini
+Port Louis,Mauritius<OR>Mauritius,Port Louis,Moris
+Victoria,Seychelles<OR>Seychelles,Victoria,Seychelles
+Moroni,Comoros<OR>Comoros,Moroni,Kwamoro
+Antananarivo,Madagascar<OR>Madagascar,Antananarivo,Madagaskar
+Djibouti City,Djibouti<OR>Djibouti,Jibuti,Jibuti
+Asmara,Eritrea<OR>Eritrea,Asmara,Eritrea
+Mogadishu,Somalia<OR>Somalia,Muqdisho,Somaliya
+Kigali,Rwanda<OR>Rwanda,Kigali,Ruwanda
+Gitega,Burundi<OR>Burundi,Gitega,Burundi
+Juba,South Sudan<OR>South Sudan,Juba,Sudan ta Kudu
+Banjul,Gambia<OR>Gambia,Banjul,Gambiya
+Bissau,Guinea-Bissau<OR>Guinea-Bissau,Bissau,Gine-Bisau
+Praia,Cape Verde<OR>Cape Verde,Praia,Kabo Verde
+London,United Kingdom<OR>United Kingdom,Landan,Biritaniya
+Paris,France<OR>France,Paris,Faransa
+Berlin,Germany<OR>Germany,Berlin,Jamus
+Rome,Italy<OR>Italy,Roma,Italiya
+Madrid,Spain<OR>Spain,Madrid,Sipaniya
+Lisbon,Portugal<OR>Portugal,Lisboa,Portugal
+Amsterdam,Netherlands<OR>Netherlands,Amsterdam,Holand
+Brussels,Belgium<OR>Belgium,Brussels,Belgium
+Bern,Switzerland<OR>Switzerland,Bern,Switzerland
+Vienna,Austria<OR>Austria,Vienna,Ostiriya
+Warsaw,Poland<OR>Poland,Warsaw,Poland
+Prague,Czech Republic<OR>Czech Republic,Prague,Jamhuriyar Czech
+Budapest,Hungary<OR>Hungary,Budapest,Hungary
+Bucharest,Romania<OR>Romania,Bucharest,Romaniya
+Sofia,Bulgaria<OR>Bulgaria,Sofia,Bulgariya
+Athens,Greece<OR>Greece,Athens,Girka
+Ankara,Turkey<OR>Turkey,Ankara,Turkiyya
+Moscow,Russia<OR>Russia,Moscow,Rasha
+Kyiv,Ukraine<OR>Ukraine,Kyiv,Ukraine
+Minsk,Belarus<OR>Belarus,Minsk,Belarus
+Vilnius,Lithuania<OR>Lithuania,Vilnius,Lithuania
+Riga,Latvia<OR>Latvia,Riga,Latvia
+Tallinn,Estonia<OR>Estonia,Tallinn,Estoniya
+Helsinki,Finland<OR>Finland,Helsinki,Finland
+Stockholm,Sweden<OR>Sweden,Stockholm,Sweden
+Oslo,Norway<OR>Norway,Oslo,Norway
+Copenhagen,Denmark<OR>Denmark,Copenhagen,Denmark
+Reykjavik,Iceland<OR>Iceland,Reykjavik,Iceland
+Dublin,Ireland<OR>Ireland,Dublin,Ireland
+Edinburgh,Scotland<OR>Scotland,Edinburgh,Scotland
+Cardiff,Wales<OR>Wales,Cardiff,Wales
+Luxembourg City,Luxembourg<OR>Luxembourg,Luxembourg City,Luxembourg
+Valletta,Malta<OR>Malta,Valletta,Malta
+Nicosia,Cyprus<OR>Cyprus,Nicosia,Cyprus
+Zagreb,Croatia<OR>Croatia,Zagreb,Kuroshiya
+Ljubljana,Slovenia<OR>Slovenia,Ljubljana,Sloveniya
+Bratislava,Slovakia<OR>Slovakia,Bratislava,Slovakia
+Belgrade,Serbia<OR>Serbia,Belgrade,Serbiya
+Podgorica,Montenegro<OR>Montenegro,Podgorica,Montenegro
+Skopje,North Macedonia<OR>North Macedonia,Skopje,Arewacin Makedoniya
+Tirana,Albania<OR>Albania,Tirana,Albaniya
+Pristina,Kosovo<OR>Kosovo,Pristina,Kosovo
+Sarajevo,Bosnia and Herzegovina<OR>Bosnia and Herzegovina,Sarajevo,Bosnia da Herzegovina
+Chisinau,Moldova<OR>Moldova,Chisinau,Moldova
+Tbilisi,Georgia<OR>Georgia,Tbilisi,Georgia
+Yerevan,Armenia<OR>Armenia,Yerevan,Armeniya
+Baku,Azerbaijan<OR>Azerbaijan,Baku,Azarbaijan
+Beijing,China<OR>China,Beijing,Sin
+Tokyo,Japan<OR>Japan,Tokyo,Japan
+Seoul,South Korea<OR>South Korea,Seoul,Koriya ta Kudu
+Pyongyang,North Korea<OR>North Korea,Pyongyang,Koriya ta Arewa
+Ulaanbaatar,Mongolia<OR>Mongolia,Ulaanbaatar,Mongolia
+New Delhi,India<OR>India,New Delhi,Indiya
+Islamabad,Pakistan<OR>Pakistan,Islamabad,Pakistan
+Dhaka,Bangladesh<OR>Bangladesh,Dhaka,Bangladesh
+Colombo,Sri Lanka<OR>Sri Lanka,Colombo,Sri Lanka
+Kathmandu,Nepal<OR>Nepal,Kathmandu,Nepal
+Thimphu,Bhutan<OR>Bhutan,Thimphu,Bhutan
+Malé,Maldives<OR>Maldives,Malé,Maldives
+Bangkok,Thailand<OR>Thailand,Bangkok,Thailand
+Hanoi,Vietnam<OR>Vietnam,Hanoi,Vietnam
+Phnom Penh,Cambodia<OR>Cambodia,Phnom Penh,Cambodia
+Vientiane,Laos<OR>Laos,Vientiane,Laos
+Naypyidaw,Myanmar<OR>Myanmar,Naypyidaw,Myanmar
+Kuala Lumpur,Malaysia<OR>Malaysia,Kuala Lumpur,Malesiya
+Singapore City,Singapore<OR>Singapore,Singapore City,Singapore
+Jakarta,Indonesia<OR>Indonesia,Jakarta,Indonesiya
+Manila,Philippines<OR>Philippines,Manila,Philippines
+Bandar Seri Begawan,Brunei<OR>Brunei,Bandar Seri Begawan,Brunei
+Dili,East Timor<OR>East Timor,Dili,East Timor
+Taipei,Taiwan<OR>Taiwan,Taipei,Taiwan
+Riyadh,Saudi Arabia<OR>Saudi Arabia,Riyadh,Saudiyya
+Abu Dhabi,United Arab Emirates<OR>United Arab Emirates,Abu Dhabi,Hadaddiyar Daular Larabawa
+Doha,Qatar<OR>Qatar,Doha,Qatar
+Manama,Bahrain<OR>Bahrain,Manama,Bahrain
+Kuwait City,Kuwait<OR>Kuwait,Kuwait City,Kuwait
+Muscat,Oman<OR>Oman,Muscat,Oman
+Sana'a,Yemen<OR>Yemen,Sana'a,Yemen
+Amman,Jordan<OR>Jordan,Amman,Jordan
+Beirut,Lebanon<OR>Lebanon,Beirut,Lebanon
+Damascus,Syria<OR>Syria,Dimashku,Siriya
+Baghdad,Iraq<OR>Iraq,Baghdad,Iraki<OR>Iraq
+Tehran,Iran<OR>Iran,Tehran,Iran
+Jerusalem,Israel<OR>Israel,Al-Quds,Isra'ila
+Ramallah,Palestine<OR>Palestine,Ramallah,Falasdinu
+"Washington, D.C.",United States<OR>United States,"Washington, D.C.",Amurka
+Ottawa,Canada<OR>Canada,Ottawa,Kanada
+Mexico City,Mexico<OR>Mexico,Mexico City,Mexico
+Brasília,Brazil<OR>Brazil,Brasília,Brazil
+Buenos Aires,Argentina<OR>Argentina,Buenos Aires,Argentina
+Santiago,Chile<OR>Chile,Santiago,Chile
+Bogotá,Colombia<OR>Colombia,Bogotá,Kolombiya
+Lima,Peru<OR>Peru,Lima,Peru
+Caracas,Venezuela<OR>Venezuela,Caracas,Venezuela
+Quito,Ecuador<OR>Ecuador,Quito,Ecuador
+Sucre,Bolivia<OR>Bolivia,Sucre,Bolivia
+Asunción,Paraguay<OR>Paraguay,Asunción,Paraguay
+Montevideo,Uruguay<OR>Uruguay,Montevideo,Uruguay
+Georgetown,Guyana<OR>Guyana,Georgetown,Guyana
+Paramaribo,Suriname<OR>Suriname,Paramaribo,Suriname
+Havana,Cuba<OR>Cuba,Havana,Kuba
+Kingston,Jamaica<OR>Jamaica,Kingston,Jamaica
+Port-au-Prince,Haiti<OR>Haiti,Port-au-Prince,Haiti
+Santo Domingo,Dominican Republic<OR>Dominican Republic,Santo Domingo,Jamhuriyar Dominika
+Port of Spain,Trinidad and Tobago<OR>Trinidad and Tobago,Port of Spain,Trinidad da Tobago
+Bridgetown,Barbados<OR>Barbados,Bridgetown,Barbados
+Nassau,Bahamas<OR>Bahamas,Nassau,Bahamas
+Belmopan,Belize<OR>Belize,Belmopan,Belize
+San José,Costa Rica<OR>Costa Rica,San José,Costa Rica
+Panama City,Panama<OR>Panama,Panama City,Panama
+Guatemala City,Guatemala<OR>Guatemala,Guatemala City,Guatemala
+Tegucigalpa,Honduras<OR>Honduras,Tegucigalpa,Honduras
+San Salvador,El Salvador<OR>El Salvador,San Salvador,El Salvador
+Managua,Nicaragua<OR>Nicaragua,Managua,Nicaragua
+Canberra,Australia<OR>Australia,Canberra,Osturaliya
+Wellington,New Zealand<OR>New Zealand,Wellington,New Zealand
+Port Moresby,Papua New Guinea<OR>Papua New Guinea,Port Moresby,Papua New Guinea
+Suva,Fiji<OR>Fiji,Suva,Fiji
+Apia,Samoa<OR>Samoa,Apia,Samoa
+Nuku'alofa,Tonga<OR>Tonga,Nuku'alofa,Tonga
+Port Vila,Vanuatu<OR>Vanuatu,Port Vila,Vanuatu
+Honiara,Solomon Islands<OR>Solomon Islands,Honiara,Tsibirin Solomon
+Tarawa,Kiribati<OR>Kiribati,Tarawa,Kiribati
+Palikir,Micronesia<OR>Micronesia,Palikir,Micronesia
+Majuro,Marshall Islands<OR>Marshall Islands,Majuro,Tsibirin Marshall
+Ngerulmud,Palau<OR>Palau,Ngerulmud,Palau
+Yaren,Nauru<OR>Nauru,Yaren,Nauru
+Funafuti,Tuvalu<OR>Tuvalu,Funafuti,Tuvalu

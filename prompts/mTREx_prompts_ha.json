@@ -1,17 +1,17 @@
 {
   "Hausa": {
-    "system": "Kai mutum ne mai zaman kanta. Amsa tambayar da ta dace da gaskiya a cikin harshen Hausa.",
+    "system": "Kai mataimaki ne mai amfani. Amsa tambayar da gaskiya cikin harshen Hausa. Amsa kawai da abin da ake nema, ba tare da ƙarin bayani ba.",
     "capitals": {
-      "user": "Wanne shine babban birnin {source}?",
+      "user": "Wanne ne babban birnin {source}?",
       "asst": "Babban birnin {source} shine"
     },
     "country": {
-      "user": "{source} yana cikin ƙanƙanin ƙasa?",
-      "asst": "{source} yana cikin ƙanƙanin ƙasa"
+      "user": "Wace ƙasa ce {source} yake ciki?",
+      "asst": "{source} yana cikin ƙasar"
     },
     "official_language": {
-      "user": "Wanne harshe ne harshe na gida na {source}?",
-      "asst": "Harshe na gida na {source} shine"
+      "user": "Wane harshe ne harshen hukuma na {source}?",
+      "asst": "Harshen hukuma na {source} shine"
     }
   }
 }

@@ -1,236 +1,236 @@
-source,target
-Nigeria,English
-Ghana,English
-Kenya,English
-Ethiopia,Amharic
-Tanzania,Swahili
-Uganda,English
-South Africa,English
-Egypt,Arabic
-Morocco,Arabic
-Algeria,Arabic
-Tunisia,Arabic
-Libya,Arabic
-Sudan,Arabic
-Chad,French
-Niger,French
-Mali,French
-Senegal,French
-Guinea,French
-Sierra Leone,English
-Liberia,English
-Ivory Coast,French
-Burkina Faso,French
-Togo,French
-Benin,French
-Cameroon,French
-Central African Republic,French
-Democratic Republic of Congo,French
-Republic of Congo,French
-Gabon,French
-Equatorial Guinea,Spanish
-Angola,Portuguese
-Zambia,English
-Zimbabwe,English
-Mozambique,Portuguese
-Malawi,English
-Botswana,English
-Namibia,English
-Lesotho,English
-Eswatini,English
-Mauritius,English
-Seychelles,English
-Comoros,French
-Madagascar,French
-Djibouti,French
-Eritrea,Tigrinya
-Somalia,Somali
-Rwanda,Kinyarwanda
-Burundi,Kirundi
-South Sudan,English
-Gambia,English
-Guinea-Bissau,Portuguese
-Cape Verde,Portuguese
-United Kingdom,English
-France,French
-Germany,German
-Italy,Italian
-Spain,Spanish
-Portugal,Portuguese
-Netherlands,Dutch
-Belgium,French
-Switzerland,German
-Austria,German
-Poland,Polish
-Czech Republic,Czech
-Hungary,Hungarian
-Romania,Romanian
-Bulgaria,Bulgarian
-Greece,Greek
-Turkey,Turkish
-Russia,Russian
-Ukraine,Ukrainian
-Belarus,Belarusian
-Lithuania,Lithuanian
-Latvia,Latvian
-Estonia,Estonian
-Finland,Finnish
-Sweden,Swedish
-Norway,Norwegian
-Denmark,Danish
-Iceland,Icelandic
-Ireland,Irish
-Scotland,English
-Wales,Welsh
-Luxembourg,Luxembourgish
-Malta,Maltese
-Cyprus,Greek
-Croatia,Croatian
-Slovenia,Slovenian
-Slovakia,Slovak
-Serbia,Serbian
-Montenegro,Montenegrin
-North Macedonia,Macedonian
-Albania,Albanian
-Kosovo,Albanian
-Bosnia and Herzegovina,Bosnian
-Moldova,Romanian
-Georgia,Georgian
-Armenia,Armenian
-Azerbaijan,Azerbaijani
-China,Mandarin
-Japan,Japanese
-South Korea,Korean
-North Korea,Korean
-Mongolia,Mongolian
-India,Hindi
-Pakistan,Urdu
-Bangladesh,Bengali
-Sri Lanka,Sinhala
-Nepal,Nepali
-Bhutan,Dzongkha
-Maldives,Dhivehi
-Thailand,Thai
-Vietnam,Vietnamese
-Cambodia,Khmer
-Laos,Lao
-Myanmar,Burmese
-Malaysia,Malay
-Singapore,English
-Indonesia,Indonesian
-Philippines,Filipino
-Brunei,Malay
-East Timor,Portuguese
-Taiwan,Mandarin
-Saudi Arabia,Arabic
-United Arab Emirates,Arabic
-Qatar,Arabic
-Bahrain,Arabic
-Kuwait,Arabic
-Oman,Arabic
-Yemen,Arabic
-Jordan,Arabic
-Lebanon,Arabic
-Syria,Arabic
-Iraq,Arabic
-Iran,Persian
-Israel,Hebrew
-Palestine,Arabic
-United States,English
-Canada,English
-Mexico,Spanish
-Brazil,Portuguese
-Argentina,Spanish
-Chile,Spanish
-Colombia,Spanish
-Peru,Spanish
-Venezuela,Spanish
-Ecuador,Spanish
-Bolivia,Spanish
-Paraguay,Spanish
-Uruguay,Spanish
-Guyana,English
-Suriname,Dutch
-Cuba,Spanish
-Jamaica,English
-Haiti,French
-Dominican Republic,Spanish
-Trinidad and Tobago,English
-Barbados,English
-Bahamas,English
-Belize,English
-Costa Rica,Spanish
-Panama,Spanish
-Guatemala,Spanish
-Honduras,Spanish
-El Salvador,Spanish
-Nicaragua,Spanish
-Dominica,English
-Saint Lucia,English
-Saint Vincent and the Grenadines,English
-Antigua and Barbuda,English
-Saint Kitts and Nevis,English
-Grenada,English
-Australia,English
-New Zealand,English
-Papua New Guinea,English
-Fiji,English
-Samoa,Samoan
-Tonga,Tongan
-Vanuatu,Bislama
-Solomon Islands,English
-Kiribati,Gilbertese
-Micronesia,English
-Marshall Islands,Marshallese
-Palau,Palauan
-Nauru,Nauruan
-Tuvalu,Tuvaluan
-Nigeria,Hausa
-Nigeria,Yoruba
-Nigeria,Igbo
-Ethiopia,Oromo
-Tanzania,English
-Kenya,Swahili
-South Africa,Zulu
-South Africa,Xhosa
-South Africa,Afrikaans
-Democratic Republic of Congo,Lingala
-Democratic Republic of Congo,Swahili
-Cameroon,English
-Mali,Bambara
-Senegal,Wolof
-Guinea,Fula
-Burkina Faso,Mooré
-Niger,Hausa
-Chad,Arabic
-Sudan,Dinka
-Somalia,Arabic
-Rwanda,English
-Burundi,French
-Madagascar,Malagasy
-Mauritius,French
-Seychelles,French
-Comoros,Arabic
-Djibouti,Somali
-Eritrea,Arabic
-Gambia,Mandinka
-Guinea-Bissau,Kriol
-Cape Verde,Kriolu
-Sierra Leone,Krio
-Liberia,Liberian English
-Ivory Coast,Dioula
-Togo,Ewe
-Benin,Fon
-Central African Republic,Sango
-Republic of Congo,Lingala
-Gabon,Fang
-Equatorial Guinea,Fang
-Angola,Umbundu
-Zambia,Bemba
-Zimbabwe,Shona
-Mozambique,Makua
-Malawi,Chichewa
-Botswana,Setswana
-Namibia,Oshiwambo
-Lesotho,Sesotho
-Eswatini,siSwati
+﻿source,target,source_ha,target_ha
+Nigeria,English,Nijeriya,Turanci<OR>Ingilishi
+Ghana,English,Ghana,Turanci<OR>Ingilishi
+Kenya,English,Kenya,Turanci<OR>Ingilishi
+Ethiopia,Amharic,Habasha,Amharik
+Tanzania,Swahili,Tanzaniya,Swahili<OR>Kiswahili
+Uganda,English,Uganda,Turanci<OR>Ingilishi
+South Africa,English,Afirka ta Kudu,Turanci<OR>Ingilishi
+Egypt,Arabic,Masar,Larabci
+Morocco,Arabic,Maroko,Larabci
+Algeria,Arabic,Aljeriya,Larabci
+Tunisia,Arabic,Tunisiya,Larabci
+Libya,Arabic,Libiya,Larabci
+Sudan,Arabic,Sudan,Larabci
+Chad,French,Cadi,Faransanci
+Niger,French,Nijar,Faransanci
+Mali,French,Mali,Faransanci
+Senegal,French,Senegal,Faransanci
+Guinea,French,Gine,Faransanci
+Sierra Leone,English,Saliyo,Turanci<OR>Ingilishi
+Liberia,English,Laberiya,Turanci<OR>Ingilishi
+Ivory Coast,French,Kot Divwar,Faransanci
+Burkina Faso,French,Burkina Faso,Faransanci
+Togo,French,Togo,Faransanci
+Benin,French,Benin,Faransanci
+Cameroon,French,Kamaru,Faransanci
+Central African Republic,French,Jamhuriyar Afirka ta Tsakiya,Faransanci
+Democratic Republic of Congo,French,Jamhuriyar Dimokaradiyyar Kwango,Faransanci
+Republic of Congo,French,Jamhuriyar Kwango,Faransanci
+Gabon,French,Gabon,Faransanci
+Equatorial Guinea,Spanish,Gine Ikwatoriya,Sifaniyanci<OR>Sipaniyanci
+Angola,Portuguese,Angola,Fotugis<OR>Portugis
+Zambia,English,Zambiya,Turanci<OR>Ingilishi
+Zimbabwe,English,Zimbabwe,Turanci<OR>Ingilishi
+Mozambique,Portuguese,Mozambik,Fotugis<OR>Portugis
+Malawi,English,Malawi,Turanci<OR>Ingilishi
+Botswana,English,Botswana,Turanci<OR>Ingilishi
+Namibia,English,Namibiya,Turanci<OR>Ingilishi
+Lesotho,English,Lesoto,Turanci<OR>Ingilishi
+Eswatini,English,Eswatini,Turanci<OR>Ingilishi
+Mauritius,English,Moris,Turanci<OR>Ingilishi
+Seychelles,English,Seychelles,Turanci<OR>Ingilishi
+Comoros,French,Kwamoro,Faransanci
+Madagascar,French,Madagaskar,Faransanci
+Djibouti,French,Jibuti,Faransanci
+Eritrea,Tigrinya,Eritrea,Tigrinya
+Somalia,Somali,Somaliya,Somali
+Rwanda,Kinyarwanda,Ruwanda,Kinyarwanda
+Burundi,Kirundi,Burundi,Kirundi
+South Sudan,English,Sudan ta Kudu,Turanci<OR>Ingilishi
+Gambia,English,Gambiya,Turanci<OR>Ingilishi
+Guinea-Bissau,Portuguese,Gine-Bisau,Fotugis<OR>Portugis
+Cape Verde,Portuguese,Kabo Verde,Fotugis<OR>Portugis
+United Kingdom,English,Biritaniya,Turanci<OR>Ingilishi
+France,French,Faransa,Faransanci
+Germany,German,Jamus,Jamusanci
+Italy,Italian,Italiya,Italiyanci
+Spain,Spanish,Sipaniya,Sifaniyanci<OR>Sipaniyanci
+Portugal,Portuguese,Portugal,Fotugis<OR>Portugis
+Netherlands,Dutch,Holand,Holananci<OR>Holanci
+Belgium,French,Belgium,Faransanci
+Switzerland,German,Switzerland,Jamusanci
+Austria,German,Ostiriya,Jamusanci
+Poland,Polish,Poland,Polanci
+Czech Republic,Czech,Jamhuriyar Czech,Czech
+Hungary,Hungarian,Hungary,Hungarian
+Romania,Romanian,Romaniya,Romaniyanci
+Bulgaria,Bulgarian,Bulgariya,Bulgariyanci
+Greece,Greek,Girka,Girkanci
+Turkey,Turkish,Turkiyya,Turkanci
+Russia,Russian,Rasha,Rashanci
+Ukraine,Ukrainian,Ukraine,Ukrainanci
+Belarus,Belarusian,Belarus,Belarusanci
+Lithuania,Lithuanian,Lithuania,Lithuania
+Latvia,Latvian,Latvia,Latvia
+Estonia,Estonian,Estoniya,Estoniyanci
+Finland,Finnish,Finland,Finnish
+Sweden,Swedish,Sweden,Yaren Sweden<OR>Swedish
+Norway,Norwegian,Norway,Norwegian
+Denmark,Danish,Denmark,Danimakanci
+Iceland,Icelandic,Iceland,Icelandic
+Ireland,Irish,Ireland,Irish
+Scotland,English,Scotland,Turanci<OR>Ingilishi
+Wales,Welsh,Wales,Welsh
+Luxembourg,Luxembourgish,Luxembourg,Luxembourgish
+Malta,Maltese,Malta,Maltese
+Cyprus,Greek,Cyprus,Girkanci
+Croatia,Croatian,Kuroshiya,Kuroshiyanci
+Slovenia,Slovenian,Sloveniya,Sloveniyanci
+Slovakia,Slovak,Slovakia,Slovak
+Serbia,Serbian,Serbiya,Sabiyanci
+Montenegro,Montenegrin,Montenegro,Montenegrin
+North Macedonia,Macedonian,Arewacin Makedoniya,Masedoniyanci
+Albania,Albanian,Albaniya,Albaniyanci
+Kosovo,Albanian,Kosovo,Albaniyanci
+Bosnia and Herzegovina,Bosnian,Bosnia da Herzegovina,Bosniyanci
+Moldova,Romanian,Moldova,Romaniyanci
+Georgia,Georgian,Georgia,Georgian
+Armenia,Armenian,Armeniya,Armeniyanci
+Azerbaijan,Azerbaijani,Azarbaijan,Azarbaijanci
+China,Mandarin,Sin,Mandarin
+Japan,Japanese,Japan,Jafanci
+South Korea,Korean,Koriya ta Kudu,Koriyanci
+North Korea,Korean,Koriya ta Arewa,Koriyanci
+Mongolia,Mongolian,Mongolia,Mongolian
+India,Hindi,Indiya,Hindanci
+Pakistan,Urdu,Pakistan,Urdu
+Bangladesh,Bengali,Bangladesh,Bengali
+Sri Lanka,Sinhala,Sri Lanka,Sinhala
+Nepal,Nepali,Nepal,Nepali
+Bhutan,Dzongkha,Bhutan,Dzongkha
+Maldives,Dhivehi,Maldives,Divehi
+Thailand,Thai,Thailand,Thai
+Vietnam,Vietnamese,Vietnam,Vietnamese
+Cambodia,Khmer,Cambodia,Khmer
+Laos,Lao,Laos,Lao
+Myanmar,Burmese,Myanmar,Burmanci
+Malaysia,Malay,Malesiya,Malay
+Singapore,English,Singapore,Turanci<OR>Ingilishi
+Indonesia,Indonesian,Indonesiya,Indonesian
+Philippines,Filipino,Philippines,Filipinanci
+Brunei,Malay,Brunei,Malay
+East Timor,Portuguese,East Timor,Fotugis<OR>Portugis
+Taiwan,Mandarin,Taiwan,Mandarin
+Saudi Arabia,Arabic,Saudiyya,Larabci
+United Arab Emirates,Arabic,Hadaddiyar Daular Larabawa,Larabci
+Qatar,Arabic,Qatar,Larabci
+Bahrain,Arabic,Bahrain,Larabci
+Kuwait,Arabic,Kuwait,Larabci
+Oman,Arabic,Oman,Larabci
+Yemen,Arabic,Yemen,Larabci
+Jordan,Arabic,Jordan,Larabci
+Lebanon,Arabic,Lebanon,Larabci
+Syria,Arabic,Siriya,Larabci
+Iraq,Arabic,Iraki,Larabci
+Iran,Persian,Iran,Farisanci
+Israel,Hebrew,Isra'ila,Ibrananci
+Palestine,Arabic,Falasdinu,Larabci
+United States,English,Amurka,Turanci<OR>Ingilishi
+Canada,English,Kanada,Turanci<OR>Ingilishi
+Mexico,Spanish,Mexico,Sifaniyanci<OR>Sipaniyanci
+Brazil,Portuguese,Brazil,Fotugis<OR>Portugis
+Argentina,Spanish,Argentina,Sifaniyanci<OR>Sipaniyanci
+Chile,Spanish,Chile,Sifaniyanci<OR>Sipaniyanci
+Colombia,Spanish,Kolombiya,Sifaniyanci<OR>Sipaniyanci
+Peru,Spanish,Peru,Sifaniyanci<OR>Sipaniyanci
+Venezuela,Spanish,Venezuela,Sifaniyanci<OR>Sipaniyanci
+Ecuador,Spanish,Ecuador,Sifaniyanci<OR>Sipaniyanci
+Bolivia,Spanish,Bolivia,Sifaniyanci<OR>Sipaniyanci
+Paraguay,Spanish,Paraguay,Sifaniyanci<OR>Sipaniyanci
+Uruguay,Spanish,Uruguay,Sifaniyanci<OR>Sipaniyanci
+Guyana,English,Guyana,Turanci<OR>Ingilishi
+Suriname,Dutch,Suriname,Holananci<OR>Holanci
+Cuba,Spanish,Kuba,Sifaniyanci<OR>Sipaniyanci
+Jamaica,English,Jamaica,Turanci<OR>Ingilishi
+Haiti,French,Haiti,Faransanci
+Dominican Republic,Spanish,Jamhuriyar Dominika,Sifaniyanci<OR>Sipaniyanci
+Trinidad and Tobago,English,Trinidad da Tobago,Turanci<OR>Ingilishi
+Barbados,English,Barbados,Turanci<OR>Ingilishi
+Bahamas,English,Bahamas,Turanci<OR>Ingilishi
+Belize,English,Belize,Turanci<OR>Ingilishi
+Costa Rica,Spanish,Costa Rica,Sifaniyanci<OR>Sipaniyanci
+Panama,Spanish,Panama,Sifaniyanci<OR>Sipaniyanci
+Guatemala,Spanish,Guatemala,Sifaniyanci<OR>Sipaniyanci
+Honduras,Spanish,Honduras,Sifaniyanci<OR>Sipaniyanci
+El Salvador,Spanish,El Salvador,Sifaniyanci<OR>Sipaniyanci
+Nicaragua,Spanish,Nicaragua,Sifaniyanci<OR>Sipaniyanci
+Dominica,English,Dominica,Turanci<OR>Ingilishi
+Saint Lucia,English,Saint Lucia,Turanci<OR>Ingilishi
+Saint Vincent and the Grenadines,English,Saint Vincent and the Grenadines,Turanci<OR>Ingilishi
+Antigua and Barbuda,English,Antigua and Barbuda,Turanci<OR>Ingilishi
+Saint Kitts and Nevis,English,Saint Kitts and Nevis,Turanci<OR>Ingilishi
+Grenada,English,Grenada,Turanci<OR>Ingilishi
+Australia,English,Osturaliya,Turanci<OR>Ingilishi
+New Zealand,English,New Zealand,Turanci<OR>Ingilishi
+Papua New Guinea,English,Papua New Guinea,Turanci<OR>Ingilishi
+Fiji,English,Fiji,Turanci<OR>Ingilishi
+Samoa,Samoan,Samoa,Samoan
+Tonga,Tongan,Tonga,Tongan
+Vanuatu,Bislama,Vanuatu,Bislama
+Solomon Islands,English,Tsibirin Solomon,Turanci<OR>Ingilishi
+Kiribati,Gilbertese,Kiribati,Gilbertese
+Micronesia,English,Micronesia,Turanci<OR>Ingilishi
+Marshall Islands,Marshallese,Tsibirin Marshall,Marshallese
+Palau,Palauan,Palau,Palauan
+Nauru,Nauruan,Nauru,Nauruan
+Tuvalu,Tuvaluan,Tuvalu,Tuvaluan
+Nigeria,Hausa,Nijeriya,Hausa
+Nigeria,Yoruba,Nijeriya,Yoruba
+Nigeria,Igbo,Nijeriya,Igbo
+Ethiopia,Oromo,Habasha,Oromo
+Tanzania,English,Tanzaniya,Turanci<OR>Ingilishi
+Kenya,Swahili,Kenya,Swahili<OR>Kiswahili
+South Africa,Zulu,Afirka ta Kudu,Zulu
+South Africa,Xhosa,Afirka ta Kudu,Xhosa
+South Africa,Afrikaans,Afirka ta Kudu,Afrikaans
+Democratic Republic of Congo,Lingala,Jamhuriyar Dimokaradiyyar Kwango,Lingala
+Democratic Republic of Congo,Swahili,Jamhuriyar Dimokaradiyyar Kwango,Swahili<OR>Kiswahili
+Cameroon,English,Kamaru,Turanci<OR>Ingilishi
+Mali,Bambara,Mali,Bambara
+Senegal,Wolof,Senegal,Wolof
+Guinea,Fula,Gine,Fulatanci
+Burkina Faso,Mooré,Burkina Faso,Mooré
+Niger,Hausa,Nijar,Hausa
+Chad,Arabic,Cadi,Larabci
+Sudan,Dinka,Sudan,Dinka
+Somalia,Arabic,Somaliya,Larabci
+Rwanda,English,Ruwanda,Turanci<OR>Ingilishi
+Burundi,French,Burundi,Faransanci
+Madagascar,Malagasy,Madagaskar,Malagasy
+Mauritius,French,Moris,Faransanci
+Seychelles,French,Seychelles,Faransanci
+Comoros,Arabic,Kwamoro,Larabci
+Djibouti,Somali,Jibuti,Somali
+Eritrea,Arabic,Eritrea,Larabci
+Gambia,Mandinka,Gambiya,Mandinka
+Guinea-Bissau,Kriol,Gine-Bisau,Kriol
+Cape Verde,Kriolu,Kabo Verde,Kriolu
+Sierra Leone,Krio,Saliyo,Krio
+Liberia,Liberian English,Laberiya,Turancin Laberiya
+Ivory Coast,Dioula,Kot Divwar,Dioula
+Togo,Ewe,Togo,Ewe
+Benin,Fon,Benin,Fon
+Central African Republic,Sango,Jamhuriyar Afirka ta Tsakiya,Sango
+Republic of Congo,Lingala,Jamhuriyar Kwango,Lingala
+Gabon,Fang,Gabon,Fang
+Equatorial Guinea,Fang,Gine Ikwatoriya,Fang
+Angola,Umbundu,Angola,Umbundu
+Zambia,Bemba,Zambiya,Bemba
+Zimbabwe,Shona,Zimbabwe,Shona
+Mozambique,Makua,Mozambik,Makua
+Malawi,Chichewa,Malawi,Chichewa
+Botswana,Setswana,Botswana,Setswana
+Namibia,Oshiwambo,Namibiya,Oshiwambo
+Lesotho,Sesotho,Lesoto,Sesotho
+Eswatini,siSwati,Eswatini,siSwati
