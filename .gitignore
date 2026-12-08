@@ -41,6 +41,9 @@ desktop.ini
 *.zip
 springer_template/
 
+# Manuscript sources stay local; the public repo hosts data, code, and results only
+paper/
+
 # Local scratch and simulation outputs (never publish as evidence)
 results/simulation/
 build/aggregate.py
