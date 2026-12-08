@@ -40,3 +40,12 @@ desktop.ini
 *.tmp
 *.zip
 springer_template/
+
+# Local scratch and simulation outputs (never publish as evidence)
+results/simulation/
+build/aggregate.py
+build/dump_results.py
+*.bak
+*.bak_statefix
+*reviewbak
+data/hausa/CSV*.txt
